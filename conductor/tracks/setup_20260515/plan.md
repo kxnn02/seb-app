@@ -5,8 +5,8 @@ This plan outlines the steps to initialize the project and implement role-based 
 ## Phase 1: Environment & Project Scaffolding
 - [x] Task: Initialize Expo project with TypeScript template. (1c40007)
 - [x] Task: Configure NativeWind and Tailwind CSS. (5a4a70c)
-- [~] Task: Set up folder structure (src/components, src/screens, src/store, etc.).
-- [ ] Task: Conductor - User Manual Verification 'Phase 1' (Protocol in workflow.md)
+- [x] Task: Set up folder structure (src/components, src/screens, src/store, etc.). (2dce7bc)
+- [x] Task: Conductor - User Manual Verification 'Phase 1' (Protocol in workflow.md) [checkpoint: bbd8c0a]
 
 ## Phase 2: Backend & State Setup
 - [ ] Task: Initialize Firebase JS SDK and configure placeholders.
