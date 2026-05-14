@@ -4,5 +4,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [ ] **Track: Project Initialization & Role-Based Onboarding**
+- [~] **Track: Project Initialization & Role-Based Onboarding**
   *Link: [./tracks/setup_20260515/](./tracks/setup_20260515/)*

@@ -3,7 +3,7 @@
 This plan outlines the steps to initialize the project and implement role-based onboarding.
 
 ## Phase 1: Environment & Project Scaffolding
-- [ ] Task: Initialize Expo project with TypeScript template.
+- [~] Task: Initialize Expo project with TypeScript template.
 - [ ] Task: Configure NativeWind and Tailwind CSS.
 - [ ] Task: Set up folder structure (src/components, src/screens, src/store, etc.).
 - [ ] Task: Conductor - User Manual Verification 'Phase 1' (Protocol in workflow.md)
