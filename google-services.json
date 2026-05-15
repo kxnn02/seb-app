@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "753616329369",
+    "project_id": "seb-app-6e56e",
+    "storage_bucket": "seb-app-6e56e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:753616329369:android:6905739501a7441a617608",
+        "android_client_info": {
+          "package_name": "com.sebapp.manila"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTPrAvO871v-Uo49iputjMj5RmYWUK1Zw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
