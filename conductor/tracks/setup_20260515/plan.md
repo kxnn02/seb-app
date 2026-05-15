@@ -9,17 +9,17 @@ This plan outlines the steps to initialize the project and implement role-based 
 - [x] Task: Conductor - User Manual Verification 'Phase 1' (Protocol in workflow.md) [checkpoint: bbd8c0a]
 
 ## Phase 2: Backend & State Setup
-- [ ] Task: Initialize Firebase JS SDK and configure placeholders.
-- [ ] Task: Implement global state store with Zustand for user role management.
-- [ ] Task: Conductor - User Manual Verification 'Phase 2' (Protocol in workflow.md)
+- [x] Task: Initialize Firebase JS SDK and configure placeholders.
+- [x] Task: Implement global state store with Zustand for user role management.
+- [x] Task: Conductor - User Manual Verification 'Phase 2' (Protocol in workflow.md)
 
 ## Phase 3: UI Implementation (Onboarding)
-- [ ] Task: Create the Role Selection screen with SSCR branding.
-- [ ] Task: Implement Pixel Art Seb mascot placeholder.
-- [ ] Task: Build role-selection logic and navigation to a "Home" placeholder.
-- [ ] Task: Conductor - User Manual Verification 'Phase 3' (Protocol in workflow.md)
+- [x] Task: Create the Role Selection screen with SSCR branding.
+- [x] Task: Implement Pixel Art Seb mascot placeholder.
+- [x] Task: Build role-selection logic and navigation to a "Home" placeholder.
+- [x] Task: Conductor - User Manual Verification 'Phase 3' (Protocol in workflow.md)
 
 ## Phase 4: Finalization & Testing
-- [ ] Task: Verify role persistence on app reload.
-- [ ] Task: Audit accessibility of the onboarding flow.
-- [ ] Task: Conductor - User Manual Verification 'Phase 4' (Protocol in workflow.md)
+- [x] Task: Verify role persistence on app reload.
+- [x] Task: Audit accessibility of the onboarding flow.
+- [x] Task: Conductor - User Manual Verification 'Phase 4' (Protocol in workflow.md)
